@@ -35,3 +35,5 @@ Sales data includes:
 ## 🔗 Author
 Pooja Bade
 
+<img width="1378" height="864" alt="Swiggy Sales(1)(1)" src="https://github.com/user-attachments/assets/b9d0db78-3861-40de-a9e3-71b164f6182a" />
+
